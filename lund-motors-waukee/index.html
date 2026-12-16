@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lund Motors | Auto Repair in Waukee, Iowa</title>
+<meta name="description" content="Lund Motors, family owned auto repair at 395 Ashworth Dr in Waukee, Iowa. Call 515-987-8176. Open Monday to Friday, 8 to 5.">
+<style>
+:root{
+  --navy:#14213d;
+  --navy-2:#1d2d52;
+  --orange:#ff8a3d;
+  --orange-ink:#b34100;
+  --paper:#f3f4f6;
+  --white:#ffffff;
+  --muted:#4a5568;
+  --line:#d5d9e0;
+  --head:"Avenir Next Condensed","Arial Narrow","Roboto Condensed","Helvetica Neue",Arial,sans-serif;
+  --body:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+}
+
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--body);font-size:17px;line-height:1.6;color:#10182b;background:var(--paper);padding-bottom:76px;overflow-x:hidden}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
+.wrap{width:100%;max-width:1080px;margin:0 auto;padding:0 20px}
+/* top bar */
+.top{background:var(--navy);color:#fff}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:60px}
+.brand{white-space:nowrap;font-family:var(--head);font-weight:800;font-size:1.35rem;letter-spacing:.02em;text-transform:uppercase;text-decoration:none}
+.brand span{color:var(--orange)}
+.toplink{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 16px;white-space:nowrap;border:2px solid var(--orange);border-radius:6px;color:#fff;text-decoration:none;font-weight:700}
+.toplink:hover{background:var(--orange);color:var(--navy)}
+/* hero */
+.hero{background:var(--navy);color:#fff;position:relative;overflow:hidden;padding:44px 0 64px}
+.hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:14px;background:repeating-linear-gradient(135deg,var(--orange) 0 18px,var(--navy) 18px 36px)}
+.hero h1{font-family:var(--head);font-size:clamp(2.6rem,9vw,5.2rem);line-height:.95;margin:0 0 14px;text-transform:uppercase;letter-spacing:.01em}
+.hero p.lead{font-size:1.15rem;max-width:34em;color:#e3e8f3;margin:0 0 26px}
+.bigphone{display:inline-flex;flex-direction:column;align-items:flex-start;gap:2px;text-decoration:none;background:var(--orange);color:var(--navy);padding:14px 26px 14px;border-radius:8px;min-height:44px}
+.bigphone small{font-size:.95rem;font-weight:700}
+.bigphone strong{font-family:var(--head);font-size:clamp(2.1rem,8vw,3.4rem);line-height:1;letter-spacing:.01em}
+.bigphone:hover{background:#ffa062}
+.hero .meta{margin-top:20px;color:#cfd7e8;font-size:1rem}
+/* sign */
+.sign{background:var(--navy-2);color:#fff;margin:-26px auto 0;max-width:640px;border-radius:10px;border:3px solid var(--orange);padding:18px 22px;position:relative;z-index:2;width:calc(100% - 40px)}
+.sign h2{font-family:var(--head);text-transform:uppercase;margin:0 0 8px;font-size:1.4rem;color:var(--orange);letter-spacing:.04em}
+.sign table{width:100%;border-collapse:collapse;font-size:1.1rem}
+.sign td{padding:6px 0;border-top:1px solid rgba(255,255,255,.2)}
+.sign td:last-child{text-align:right;font-weight:700}
+.sign .closed td:last-child{font-weight:400;color:#c9d2e6}
+/* sections */
+section{padding:56px 0}
+h2.sec{font-family:var(--head);text-transform:uppercase;font-size:clamp(1.9rem,5vw,2.8rem);line-height:1;margin:0 0 8px;color:var(--navy)}
+
+.kicker{color:var(--muted);margin:0 0 28px;max-width:38em}
+.svc{display:grid;grid-template-columns:1fr;gap:0 48px}
+.svc div{border-top:3px solid var(--navy);padding:14px 0 22px}
+
+.svc h3{font-family:var(--head);text-transform:uppercase;font-size:1.35rem;margin:0 0 6px;color:var(--navy);letter-spacing:.03em}
+.svc ul{list-style:none;margin:0;padding:0}
+.svc li{padding:5px 0 5px 22px;position:relative}
+.svc li::before{content:"";position:absolute;left:0;top:.8em;width:10px;height:10px;background:var(--orange);transform:rotate(45deg)}
+.about{background:var(--white)}
+.about .wrap{display:grid;gap:28px}
+.about p{margin:0 0 14px;max-width:38em}
+.fam{display:flex;flex-wrap:wrap;gap:10px;margin:6px 0 0;padding:0;list-style:none}
+.fam li{background:var(--navy);color:#fff;padding:8px 14px;border-radius:6px;min-height:44px;display:flex;align-items:center;font-weight:600}
+.also{display:grid;gap:18px}
+.also article{background:var(--white);border:1px solid var(--line);border-left:6px solid var(--orange);padding:16px 18px;border-radius:6px}
+.also h3{font-family:var(--head);text-transform:uppercase;margin:0 0 4px;font-size:1.25rem;color:var(--navy)}
+
+.also p{margin:0 0 8px}
+.also a.tel{color:var(--orange-ink);font-weight:700;display:inline-flex;align-items:center;min-height:44px}
+.find{background:var(--navy);color:#fff}
+.find h2.sec{color:#fff}
+.find address{font-style:normal;font-size:1.3rem;line-height:1.4;margin:0 0 10px}
+.find p{margin:0 0 18px;color:#dfe5f1;max-width:34em}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border-radius:8px;font-weight:800;text-decoration:none;font-size:1.05rem}
+.btn.primary{background:var(--orange);color:var(--navy)}
+.btn.ghost{border:2px solid #fff;color:#fff;margin-left:0}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.final{background:var(--orange);color:var(--navy);text-align:left}
+.final h2{font-family:var(--head);text-transform:uppercase;font-size:clamp(1.8rem,6vw,3rem);margin:0 0 10px;line-height:1}
+.final .btn{background:var(--navy);color:#fff}
+.final p{margin:0 0 18px;font-size:1.1rem}
+footer{background:#0b1228;color:#c3cbda;padding:22px 0;font-size:.95rem}
+footer a{color:#fff}
+.demo-note{opacity:.85}
+/* sticky call bar */
+.callbar{position:fixed;left:0;right:0;bottom:0;z-index:20;background:var(--orange);color:var(--navy);display:flex;align-items:center;justify-content:center;min-height:60px;font-weight:800;font-size:1.15rem;text-decoration:none;box-shadow:0 -2px 10px rgba(0,0,0,.25)}
+@media (min-width:760px){
+  body{padding-bottom:0}
+  .callbar{display:none}
+  .svc{grid-template-columns:1fr 1fr}
+  .about .wrap{grid-template-columns:1.1fr .9fr;align-items:start}
+  .also{grid-template-columns:1fr 1fr 1fr}
+  .hero{padding:72px 0 84px}
+}
+a:not([class]),a.logo,a.brand{min-height:44px}a:not([class]),a.brand{display:inline-flex;align-items:center}a.logo{display:inline-block;padding:4px 0}</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top">Lund <span>Motors</span></a>
+    <a class="toplink" href="tel:+15159878176" aria-label="Call Lund Motors at 515-987-8176">Call now</a>
+  </div>
+</header>
+
+<main id="top">
+  <div class="hero">
+    <div class="wrap">
+      <h1>Auto repair<br>in Waukee</h1>
+      <p class="lead">Family owned and operated. Brakes, tires, check engine lights, oil changes and more, at 395 Ashworth Dr.</p>
+      <a class="bigphone" href="tel:+15159878176" aria-label="Call Lund Motors general repair at 515-987-8176">
+        <small>Tap to call general repair</small>
+        <strong>515-987-8176</strong>
+      </a>
+      <p class="meta">Monday to Friday, 8 to 5. Saturday and Sunday closed.</p>
+    </div>
+  </div>
+
+  <div class="sign" role="group" aria-labelledby="hrs">
+    <h2 id="hrs">Shop hours</h2>
+    <table>
+      <tr><td>Monday to Friday</td><td>8 am to 5 pm</td></tr>
+      <tr class="closed"><td>Saturday</td><td>Closed</td></tr>
+      <tr class="closed"><td>Sunday</td><td>Closed</td></tr>
+    </table>
+  </div>
+
+  <section id="services">
+    <div class="wrap">
+      <h2 class="sec">What we fix</h2>
+      <p class="kicker">Mechanical and electrical repairs on almost all makes and models of cars, trucks, vans and SUVs.</p>
+      <div class="svc">
+        <div>
+          <h3>Brakes</h3>
+          <ul><li>Brakes checked</li><li>Disk replacement</li><li>Systems flushing</li></ul>
+        </div>
+        <div>
+          <h3>Car checks</h3>
+          <ul><li>Check engine light</li><li>Computer diagnostics</li><li>Electrical systems</li><li>Tire pressure light</li></ul>
+        </div>
+        <div>
+          <h3>Tires</h3>
+          <ul><li>Pressure check, patching and plugging</li><li>Mounting and balancing</li><li>Alignment and rotation</li><li>Replacement and new tires</li></ul>
+        </div>
+        <div>
+          <h3>Preventive maintenance</h3>
+          <ul><li>Oil changes</li><li>Power steering and flushing</li><li>Battery replacement</li><li>Belt and hose repair and replacement</li><li>Engine fluid services</li></ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="about" id="about">
+    <div class="wrap">
+      <div>
+        <h2 class="sec">A Waukee family shop</h2>
+        <p>Bob Lund started Lund Motors in 1998 as a small used car lot and repair shop. His sons Chris, Jeff and Jeremy, all Waukee high school graduates, joined him.</p>
+        <p>The Waukee shop handles general repair. Lund Motors is also a licensed used car dealer, and buys and sells used cars, trucks, vans, SUVs and crossovers.</p>
+      </div>
+      <ul class="fam" aria-label="Lund Motors at a glance">
+        <li>Family owned and operated</li>
+        <li>General repair in Waukee</li>
+        <li>Used vehicle sales</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="more">
+    <div class="wrap">
+      <h2 class="sec">More from Lund Motors</h2>
+      <p class="kicker">Call 515-993-1075 for the performance shop, auto sales and storage.</p>
+      <div class="also">
+        <article>
+          <h3>Performance shop</h3>
+          <p>Dyno testing and tuning, performance parts, engine swaps and custom work at the Adel location.</p>
+          <a class="tel" href="tel:+15159931075">515-993-1075</a>
+        </article>
+        <article>
+          <h3>Auto sales</h3>
+          <p>Reliable, affordable used cars, trucks, vans and SUVs.</p>
+          <a class="tel" href="tel:+15159931075">515-993-1075</a>
+        </article>
+        <article>
+          <h3>RV and boat storage</h3>
+          <p>Open-air and enclosed storage for cars, trucks, boats and RVs in Adel.</p>
+          <a class="tel" href="tel:+15159931075">515-993-1075</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="find" id="find">
+    <div class="wrap">
+      <h2 class="sec">Find the shop</h2>
+      <address>395 Ashworth Dr<br>Waukee, IA 50263</address>
+      <p>On the corner of Ashworth and 4th Street, near the town triangle. Open Monday to Friday, 8 to 5.</p>
+      <div class="btns">
+        <a class="btn primary" href="https://www.google.com/maps/search/?api=1&amp;query=395+Ashworth+Dr+Waukee+IA+50263">Open in Maps</a>
+        <a class="btn ghost" href="mailto:lund.motors@mchsi.com">Email the shop</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="final" id="call">
+    <div class="wrap">
+      <h2>Warning light on?</h2>
+      <p>Call the Waukee shop, Monday to Friday, 8 to 5.</p>
+      <a class="btn" href="tel:+15159878176">Call 515-987-8176</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Lund Motors, 395 Ashworth Dr, Waukee, IA 50263. General repair 515-987-8176.</p>
+    <p class="demo-note">Design preview made for Lund Motors by Joshua Lake, Waukee. Details come from lundmotors.com.</p>
+  </div>
+</footer>
+
+<a class="callbar" href="tel:+15159878176" aria-label="Call Lund Motors at 515-987-8176">Call 515-987-8176</a>
+</body>
+</html>
